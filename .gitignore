@@ -12,3 +12,7 @@ __pycache__/
 # Игнорируем системные файлы и настройки редактора
 .vscode/
 .idea/
+.env
+venv/
+__pycache__/
+chroma_db/
